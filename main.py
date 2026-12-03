@@ -10,13 +10,14 @@ import os
 import sys
 
 LINE = (
-    # Opens like a review ("One star."), names the grievance in cat terms
-    # (a warm laptop — the cat's heated bed — swapped for a cold second
-    # monitor), then lands the punchline: the cat's revenge is sitting on
-    # the keyboard, out of spite. Keyboard, monitor, laptop — all concrete
-    # home-office detail, all feline preoccupations.
-    "One star. My human replaced my warm laptop with a second monitor. "
-    "I now sit on his keyboard out of spite."
+    # Opens like a review ("One star:"), names the grievance in cat terms
+    # (a warm laptop — the cat's heated bed — swapped for a cold monitor),
+    # then lands the punchline by showing the consequence instead of
+    # stating the emotion: the human's code now has paw prints in it.
+    # No "out of spite" — the revenge is visible in the work itself.
+    # Keyboard, monitor, laptop, code — all concrete home-office detail.
+    "One star: my human swapped my warm laptop for a cold monitor. "
+    "His code now has paw prints."
 )
 
 
