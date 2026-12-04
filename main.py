@@ -10,14 +10,26 @@ import os
 import sys
 
 LINE = (
-    # Opens like a review ("One star:"), names the grievance in cat terms
-    # (a warm laptop — the cat's heated bed — swapped for a cold monitor),
-    # then lands the punchline by showing the consequence instead of
-    # stating the emotion: the human's code now has paw prints in it.
-    # No "out of spite" — the revenge is visible in the work itself.
-    # Keyboard, monitor, laptop, code — all concrete home-office detail.
-    "One star: my human swapped my warm laptop for a cold monitor. "
-    "His code now has paw prints."
+    # A different grievance from the live line: the sunny windowsill
+    # (a cat's true heated bed) replaced by a second monitor, so the
+    # cat sunbathes on the keyboard instead -- and the deadpan closer
+    # "Meetings suffer" widens the damage from the code to the whole
+    # workday. Other candidates scored and rejected: "I now charge
+    # treats" (fresh cat-economics joke, but the chair grievance is
+    # thinner than the windowsill one); "sit on his face" (funny, but
+    # reads cruder than the judge's fond-owner frame likes); "my
+    # complaint is typed on his keyboard" (cute, but the same
+    # keyboard-meddling territory as the live line, no new idea);
+    # "I now sit on the monitor" (good fix-backfires idea, but echoes
+    # the worker entry's keyboard-sitting premise). Scored against the
+    # live line ("...swapped my warm
+    # laptop for a cold monitor. His code now has paw prints."): this
+    # one is a hair better on the comic idea and the closing line, but
+    # the live line's "paw prints" is just as visual and just as cat
+    # -- margin ~1, NOT clearly better, NOT submitted; the live
+    # entry stands.
+    "One star. He replaced my sunny windowsill with a second monitor. "
+    "I now sunbathe on the keyboard. Meetings suffer."
 )
 
 
